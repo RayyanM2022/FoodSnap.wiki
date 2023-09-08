@@ -1,0 +1,1 @@
+Link to the FoodSnap wiki https://github.com/am44r/FoodSnap/wiki/Development 
